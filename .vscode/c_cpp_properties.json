@@ -1,0 +1,70 @@
+//
+// !!! WARNING !!! AUTO-GENERATED FILE!
+// PLEASE DO NOT MODIFY IT AND USE "platformio.ini":
+// https://docs.platformio.org/page/projectconf/section_env_build.html#build-flags
+//
+{
+    "configurations": [
+        {
+            "name": "PlatformIO",
+            "includePath": [
+                "C:/Users/ingco/Documents/PlatformIO/Projects/Arduino-Shell-main/include",
+                "C:/Users/ingco/Documents/PlatformIO/Projects/Arduino-Shell-main/src",
+                "C:/Users/ingco/.platformio/packages/framework-arduino-avr-minicore/cores/MiniCore",
+                "C:/Users/ingco/.platformio/packages/framework-arduino-avr-minicore/variants/standard",
+                "C:/Users/ingco/.platformio/packages/framework-arduino-avr-minicore/libraries/AVR_examples/src",
+                "C:/Users/ingco/.platformio/packages/framework-arduino-avr-minicore/libraries/EEPROM/src",
+                "C:/Users/ingco/.platformio/packages/framework-arduino-avr-minicore/libraries/Flash/src",
+                "C:/Users/ingco/.platformio/packages/framework-arduino-avr-minicore/libraries/SPI/src",
+                "C:/Users/ingco/.platformio/packages/framework-arduino-avr-minicore/libraries/SPI1/src",
+                "C:/Users/ingco/.platformio/packages/framework-arduino-avr-minicore/libraries/SoftwareSerial/src",
+                "C:/Users/ingco/.platformio/packages/framework-arduino-avr-minicore/libraries/Wire/src",
+                "C:/Users/ingco/.platformio/packages/framework-arduino-avr-minicore/libraries/Wire1/src",
+                ""
+            ],
+            "browse": {
+                "limitSymbolsToIncludedHeaders": true,
+                "path": [
+                    "C:/Users/ingco/Documents/PlatformIO/Projects/Arduino-Shell-main/include",
+                    "C:/Users/ingco/Documents/PlatformIO/Projects/Arduino-Shell-main/src",
+                    "C:/Users/ingco/.platformio/packages/framework-arduino-avr-minicore/cores/MiniCore",
+                    "C:/Users/ingco/.platformio/packages/framework-arduino-avr-minicore/variants/standard",
+                    "C:/Users/ingco/.platformio/packages/framework-arduino-avr-minicore/libraries/AVR_examples/src",
+                    "C:/Users/ingco/.platformio/packages/framework-arduino-avr-minicore/libraries/EEPROM/src",
+                    "C:/Users/ingco/.platformio/packages/framework-arduino-avr-minicore/libraries/Flash/src",
+                    "C:/Users/ingco/.platformio/packages/framework-arduino-avr-minicore/libraries/SPI/src",
+                    "C:/Users/ingco/.platformio/packages/framework-arduino-avr-minicore/libraries/SPI1/src",
+                    "C:/Users/ingco/.platformio/packages/framework-arduino-avr-minicore/libraries/SoftwareSerial/src",
+                    "C:/Users/ingco/.platformio/packages/framework-arduino-avr-minicore/libraries/Wire/src",
+                    "C:/Users/ingco/.platformio/packages/framework-arduino-avr-minicore/libraries/Wire1/src",
+                    ""
+                ]
+            },
+            "defines": [
+                "PLATFORMIO=60119",
+                "ARDUINO_AVR_ATmega328P",
+                "DEMO_BAUD=57600UL",
+                "FW_VERSION=\"1.1.0\"",
+                "FEATURE_I2C=1",
+                "FEATURE_EEPROM=1",
+                "FEATURE_FS=1",
+                "FEATURE_TONE=0",
+                "FEATURE_LOWLEVEL=1",
+                "F_CPU=16000000L",
+                "ARDUINO_ARCH_AVR",
+                "ARDUINO=10808",
+                "__AVR_ATmega328P__",
+                ""
+            ],
+            "cStandard": "gnu11",
+            "cppStandard": "gnu++17",
+            "compilerPath": "C:/Users/ingco/.platformio/packages/toolchain-atmelavr/bin/avr-gcc.exe",
+            "compilerArgs": [
+                "-mcall-prologues",
+                "-mmcu=atmega328p",
+                ""
+            ]
+        }
+    ],
+    "version": 4
+}
